@@ -1,19 +1,11 @@
-# algorithm-training-java
+# Java · Algorithm practice
 
-## DE: Ziel
-Algorithmen-Training fuer AP1 und technische Interviews mit Java.
+Kleine Übungen für sicheres Denken in Schleifen, Arrays und Strings.
 
-## DE: Struktur
-- `easy/`: leichte Aufgaben (Array, String, Schleifen)
-- `medium/`: mittelstufe Aufgaben (HashMap, Sliding Window, Sortierung)
-- `patterns/`: wiederkehrende Loesungsmuster
-- `weekly/`: Lernplan und Fortschritt
+- [Tag 1: Grundlagen](easy/day01_java_basics/): gerade Zahlen, Durchschnitt und Passwortprüfung
+- [Tag 2: Arrays & Strings](easy/day02_arrays_strings/): Statistik, Zeichenhäufigkeit und Palindrome
+- [Vorhandener Wochenplan](weekly/week-01-plan.md)
 
-## DE: Week 1
-Siehe `weekly/week-01-plan.md`.
+Jede Aufgabe ist eine eigenständige Java-Datei. Mit installiertem JDK im jeweiligen Aufgabenordner kompilieren und starten. Weitere Schwierigkeitsstufen werden erst ergänzt, wenn Übungen vorhanden sind.
 
-## EN: Goal
-Java algorithm training for exam speed, clean logic, and interview readiness.
-
-## EN: Structure
-Easy/medium problem sets, reusable patterns, and weekly progress.
+[Java-Anwendungen](https://github.com/lilarosa/java-projects) · [Lernübersicht](https://github.com/lilarosa/IT-Learning-Journey)
